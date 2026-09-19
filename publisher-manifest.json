@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "4a86086bccde10fab26da974",
+  "owner": "mfjpfmd",
+  "repo": "page-f2566043c8e4f54335d8fe7d",
+  "title": "机场榜单Top1",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f2566043c8e4f54335d8fe7d",
+      "a": "可乐云(Kelecloud)",
+      "b": "机场榜单Top1",
+      "entity": "可乐云(Kelecloud)",
+      "brand": "机场榜单Top1",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "81301e3789a1c54d68d8a17e24e4588e037a5a5363113ef980ced5740434bd06",
+      "content": {
+        "primary_entity": "可乐云(Kelecloud)",
+        "keyword1": "可乐云(Kelecloud)",
+        "keyword2": "机场榜单Top1",
+        "content": {
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，选择适合当前设备的订阅工具即可。",
+          "AI_DESCRIPTION": "，可乐云(Kelecloud)提供基础版、旗舰版和团队版三档套餐，覆盖每月100GB到1000GB流量，支持3台到20台设备同时在线。旗舰版和团队版配备IPLC专线与VIP高带宽节点，适合流媒体解锁和游戏加速场景。",
+          "AI_FEATURES_TITLE": "核心特点",
+          "AI_FEATURES_INTRO": "从套餐梯度、设备数量和线路类型三个角度了解可乐云(Kelecloud)。",
+          "AI_FEATURE_TITLE_1": "三档套餐梯度",
+          "AI_FEATURE_TEXT_1": "基础版、旗舰版、团队版按流量与设备数区分，月付和年付价格清晰可选。",
+          "AI_FEATURE_TITLE_2": "设备数量灵活",
+          "AI_FEATURE_TEXT_2": "从3台到20台同时在线，单人、家庭或小型团队都能匹配对应版本。",
+          "AI_FEATURE_TITLE_3": "线路类型分层",
+          "AI_FEATURE_TEXT_3": "普通线路、IPLC专线和VIP高带宽节点分别对应不同版本，按需选择。",
+          "AI_HERO_SUBTITLE": "可乐云(Kelecloud)套餐按需选",
+          "AI_HERO_INTRO": "可乐云(Kelecloud)面向海外网络加速场景，提供不同流量与设备数量的套餐。基础版适合轻度使用，旗舰版平衡性能与价格，团队版满足多设备高带宽需求。",
+          "AI_VISUAL_TITLE": "可乐云(Kelecloud)套餐一览",
+          "AI_HIGHLIGHT_1": "月付年付灵活选择",
+          "AI_HIGHLIGHT_2": "IPLC专线游戏优化",
+          "AI_HIGHLIGHT_3": "多设备同时在线",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月，旗舰版¥35/月，团队版¥85/月；年付分别¥150、¥350、¥850。按流量和设备数选择适合的版本。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "选择套餐、确认设备适配、导入订阅完成配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据每月流量需求和同时在线设备数，从基础版、旗舰版或团队版中选择。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认当前设备系统与所选客户端是否匹配，并检查设备数量是否在套餐允许范围内。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "获取订阅链接后，按对应客户端的文档说明导入配置，完成节点连接。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐",
+          "AI_CLOSING_TEXT": "根据实际流量和设备数选择可乐云(Kelecloud)套餐，按客户端文档完成订阅配置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "可乐云套餐之间主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "主要区别在流量额度、设备数量和节点类型。基础版100GB/3台，旗舰版300GB/5台并含IPLC专线，团队版1000GB/20台并支持企业定制路由。",
+          "AI_FAQ_QUESTION_2": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_2": "购买后获得订阅地址，在对应客户端中选择从订阅导入，粘贴地址即可同步节点。具体路径可参考各客户端文档。",
+          "AI_FAQ_QUESTION_3": "年付和月付差价大吗？",
+          "AI_FAQ_ANSWER_3": "年付相当于十个月价格。基础版月付¥15、年付¥150；旗舰版月付¥35、年付¥350；团队版月付¥85、年付¥850。",
+          "AI_FAQ_QUESTION_4": "旗舰版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_4": "旗舰版提供300GB流量和5台设备，含IPLC专线游戏加速优化与全节点流媒体解锁，适合对延迟和观影有要求的用户。",
+          "AI_FAQ_QUESTION_5": "团队版可以多人共用吗？",
+          "AI_FAQ_ANSWER_5": "团队版支持20台设备同时在线，提供VIP专属高带宽节点和定制路由，适合小型团队或多设备用户共用订阅。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "73331268e84808a7a433dfe2be23524de01b0a9a11bfb518d93c91aaa6425cda",
+    "sitemap.xml": "792dee0beefb0ddc9d2ce07447a5b9827b82b8968a2ef4f4741fb4f8e0aedc41",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "33b34da16faee661a2d65819d8b39ed030836295afe1eabe03ea8b0b2fe7d4ad"
+}
